@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+
+    <!-- 文字コード！-->
+    <meta charset="UTF-8">
+
+    <!-- ブラウザで表示されるタイトル !-->
+    <title>お知らせ一覧 | 天然温泉 しろねりの湯</title>
+
+    <!-- スタイルシート -->
+    <link href="css/reset.min.css" rel="stylesheet" type="text/css">
+    <link href="css/style.css" rel="stylesheet" type="text/css">
+
+    <!-- 表示領域をデバイス依存にする、viewportを設定 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ディスクリプション設定 -->
+    <meta name="description" content="「天然温泉 しろねりの湯」のお知らせ一覧です。臨時休業や日替わり薬湯イベントなどの最新情報をご案内します。">
+
+    <!-- OGP設定 -->
+    <meta property="og:site_name" content="天然温泉 しろねりの湯">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://SHIRONERI-NO-YU.com/news-list.html">
+    <meta property="og:image" content="https://SHIRONERI-NO-YU.com/images/OGP.jpg">
+    <meta property="og:title" content="お知らせ一覧 | 天然温泉 しろねりの湯">
+    <meta property="og:description" content="「天然温泉 しろねりの湯」のお知らせ一覧です。臨時休業や日替わり薬湯イベントなどの最新情報をご案内します。">
+    <meta property="og:locale" content="ja_JP">
+    
+    <!-- ファビコン !-->
+    <link rel="icon" href="images/favicon.ico">
+
+  </head>
+
+
+  <body class="page-news-list">
+    <!---------------------------------
+      ヘッダー
+    ---------------------------------->
+    <header id="header">
+
+      <div class="header-inner">
+
+        <p class="site-logo">
+          <a href="index.html"><img src="images/logo_SHIRONERI-NO-YU.svg" alt="天然温泉 しろねりの湯"></a>
+        </p>
+
+        <ul class="header-info">
+          <li>
+            <p class="bold">
+              お問い合わせ
+              <img src="images/icon-phone.svg" width="21" alt="" aria-hidden="true">
+              <a href="tel:042-123-4567" class="tel">042-123-4567</a>
+            </p>
+          </li>
+          <li class="divider" aria-hidden="true">|</li>
+          <li>
+            <p class="bold">
+              <img src="images/icon-clock.svg" width="22" alt="" aria-hidden="true">
+              10:00 〜 23:00（最終受付 22:30）
+            </p>
+          </li>
+        </ul>
+
+        <div class="header-menu">
+          <a href="#menu-drawer" aria-label="メニューを開く"><img src="images/icon-menu.svg" width="56" alt="Menu"></a>
+        </div>
+        
+      </div>
+
+    </header>
+
+    <!---------------------------------
+      メニュー
+    ---------------------------------->
+
+    <div class="menu-drawer" id="menu-drawer">
+
+      <div class="menu-inner">
+
+        <div class="menu-top">
+          <a href="index.html" class="menu-logo">
+            <img src="images/logo_SHIRONERI-NO-YU.svg" alt="天然温泉 しろねりの湯">
+          </a>
+          <div class="menu-close">
+            <a href="#menu-close" id="menu-close" aria-label="メニューを閉じる"><img src="images/icon-menu-close.svg" width="56" alt="Close"></a>
+          </div>
+        </div>
+
+        <nav class="drawer-nav">
+          <ul>
+            <li><a href="index.html#news" class="button-nav">お知らせ</a></li>
+            <li><a href="index.html#about" class="button-nav">しろねりの湯とは</a></li>
+            <li><a href="index.html#facilities" class="button-nav">施設案内</a></li>
+            <li><a href="index.html#information" class="button-nav">ご利用案内</a></li>
+            <li><a href="index.html#access" class="button-nav">アクセス</a></li>
+          </ul>
+        </nav>
+
+        <div class="drawer-sns">
+          <p class="bold">＼ 最新情報はこちら ／</p>
+          <ul class="sns-buttons">
+            <li><a href="#" class="button external-link" target="_blank" rel="noopener noreferrer">
+              <img src="images/Instagram_Glyph_Gradient.svg" width="28" alt="" aria-hidden="true">
+              Instagram
+              <img class="svg" src="images/icon-external-link.svg" width="23" alt="" aria-hidden="true">
+            </a></li>
+            <li><a href="#" class="button external-link" target="_blank" rel="noopener noreferrer">
+              <img src="images/logo.svg" class="img-x" width="26" alt="" aria-hidden="true">
+              公式X（旧Twitter）
+              <img class="svg" src="images/icon-external-link.svg" width="23" alt="" aria-hidden="true">
+            </a></li>
+          </ul>
+        </div>
+
+        <ul class="drawer-info sp-only">
+          <li>
+            <p class="bold">
+              お問い合わせ
+              <img src="images/icon-phone.svg" width="21" alt="" aria-hidden="true">
+              <a href="tel:042-123-4567" class="tel">042-123-4567</a>
+            </p>
+          </li>
+          <li>
+            <p class="bold">
+              <img src="images/icon-clock.svg" width="22" alt="" aria-hidden="true">
+              10:00 〜 23:00（最終受付 22:30）
+            </p>
+          </li>
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!---------------------------------
+      お知らせ記事一覧
+    ---------------------------------->
+
+    <main>
+      <section id="news-list" class="fadein">
+
+        <div class="section-inner">
+
+          <div class="heading-line">
+            <p class="section-small">News</p>
+            <h1 class="large">お知らせ一覧</h1>
+          </div>
+
+          <div class="news-list">
+            <a href="news-detail.html" class="news-item">
+              <p class="small">2026.12.01</p>
+              <span class="news-tag is-important">重要</span>
+              <p class="medium">設備点検に伴う臨時休業のお知らせ</p>
+            </a>
+            <a href="news-detail.html" class="news-item">
+              <p class="small">2026.11.15</p>
+              <span class="news-tag is-event">イベント</span>
+              <p class="medium">【日替わり薬湯】「無病息災を願う柚子湯」を開催いたします</p>
+            </a>
+            <a href="news-detail.html" class="news-item">
+              <p class="small">2026.10.07</p>
+              <span class="news-tag is-news">お知らせ</span>
+              <p class="medium">情報誌「〇〇特集号」に当店が掲載されました</p>
+            </a>
+            <a href="news-detail.html" class="news-item">
+              <p class="small">2026.10.01</p>
+              <span class="news-tag is-event">イベント</span>
+              <p class="medium">【日替わり薬湯】「血行促進！生姜の湯」を開催いたします</p>
+            </a>
+            <a href="news-detail.html" class="news-item">
+              <p class="small">2026.12.01</p>
+              <span class="news-tag is-important">重要</span>
+              <p class="medium">設備点検に伴う臨時休業のお知らせ</p>
+            </a>
+            <a href="news-detail.html" class="news-item">
+              <p class="small">2026.11.15</p>
+              <span class="news-tag is-event">イベント</span>
+              <p class="medium">【日替わり薬湯】「無病息災を願う柚子湯」を開催いたします</p>
+            </a>
+            <a href="news-detail.html" class="news-item">
+              <p class="small">2026.10.07</p>
+              <span class="news-tag is-news">お知らせ</span>
+              <p class="medium">情報誌「〇〇特集号」に当店が掲載されました</p>
+            </a>
+            <a href="news-detail.html" class="news-item">
+              <p class="small">2026.10.01</p>
+              <span class="news-tag is-event">イベント</span>
+              <p class="medium">【日替わり薬湯】「血行促進！生姜の湯」を開催いたします</p>
+            </a>
+            <a href="news-detail.html" class="news-item">
+              <p class="small">2026.12.01</p>
+              <span class="news-tag is-important">重要</span>
+              <p class="medium">設備点検に伴う臨時休業のお知らせ</p>
+            </a>
+            <a href="news-detail.html" class="news-item">
+              <p class="small">2026.11.15</p>
+              <span class="news-tag is-event">イベント</span>
+              <p class="medium">【日替わり薬湯】「無病息災を願う柚子湯」を開催いたします</p>
+            </a>
+            <a href="news-detail.html" class="news-item">
+              <p class="small">2026.10.07</p>
+              <span class="news-tag is-news">お知らせ</span>
+              <p class="medium">情報誌「〇〇特集号」に当店が掲載されました</p>
+            </a>
+            <a href="news-detail.html" class="news-item">
+              <p class="small">2026.10.01</p>
+              <span class="news-tag is-event">イベント</span>
+              <p class="medium">【日替わり薬湯】「血行促進！生姜の湯」を開催いたします</p>
+            </a>
+            <a href="news-detail.html" class="news-item">
+              <p class="small">2026.09.30</p>
+              <span class="news-tag is-news">お知らせ</span>
+              <p class="medium">リニューアルオープンのお知らせ</p>
+            </a>
+          </div>
+
+          <div class="news-more">
+            <a href="index.html" class="button">ホームへ戻る</a>
+          </div>
+
+        </div>
+
+      </section>
+    </main>
+
+    <!---------------------------------
+      ページトップ
+    ---------------------------------->
+    
+    <a href="#" class="page-top" id="page-top" aria-label="トップに戻る">
+      <span class="page-top-text">TOP</span>
+    </a>
+
+    <!---------------------------------
+      フッター
+    ---------------------------------->
+
+    <footer id="footer">
+
+      <div class="footer-logo">
+        <img src="images/logo_SHIRONERI-NO-YU.svg" alt="天然温泉 しろねりの湯">
+      </div>
+
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="index.html#news">お知らせ</a></li>
+          <li><a href="index.html#about">しろねりの湯とは</a></li>
+          <li><a href="index.html#facilities">施設案内</a></li>
+          <li><a href="index.html#information">ご利用案内</a></li>
+          <li><a href="index.html#access">アクセス</a></li>
+        </ul>
+      </nav>
+
+      <ul class="sns-link">
+        <li><a href="#" target="_blank" rel="noopener noreferrer">
+          <img src="images/Instagram_Glyph_Gradient.svg" alt="Instagram">
+        </a></li>
+        <li><a href="#" target="_blank" rel="noopener noreferrer">
+          <img src="images/logo.svg" class="img-x" alt="公式X（旧Twitter）">
+        </a></li>
+      </ul>
+
+      <p class="copyright">© 2026 Shironeri-no-yu. All Rights Reserved.</p>
+
+    </footer>
+
+
+
+    <!-- jQueryの読み込み -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    
+    <!-- ScrollRevealの読み込み -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <script type="text/javascript">
+      
+      ScrollReveal().reveal('.fadein', {
+        duration: 800,
+        viewFactor: 0.2,
+        origin: 'bottom',
+        distance: '24px',
+      });
+
+      // jQueryの記述をここに書く
+      $(function() {
+        const $pageTop = $('#page-top');
+      $(window).on('scroll', function() {
+        if ($(this).scrollTop() > 300) {
+          $pageTop.addClass('is-show');
+        } else {
+          $pageTop.removeClass('is-show');
+        }
+      });
+
+      });
+    </script>
+
+  </body>
+</html>
